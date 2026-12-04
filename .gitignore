@@ -26,7 +26,7 @@ node_modules/
 .env
 .example
 .env.*
-!.env.example
+.env.example
 dist/
 build/
 .vite/
