@@ -24,6 +24,7 @@ dist-ssr
 *.sw?
 node_modules/
 .env
+.example
 .env.*
 !.env.example
 dist/
